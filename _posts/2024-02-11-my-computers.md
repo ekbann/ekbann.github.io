@@ -33,11 +33,12 @@ My quest to learn computer architecture and programming started in the 80s with 
 - CPU: Intel Core i5-12400F 2.5GHz (Turbo 4.4GHz) 6-cores HT (19,578 CPU Mark)
 - Memory: 32GB DDR4-2666
 - Storage: (Windows) 1TB M.2 NVMe
-- Storage: (Linux) Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 Gen4x4
+- Storage: (Linux) Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 Gen4x4 ($165 New)
 - GPU: ~~Nvidia GeForce GTX 1660 Super 6GB GDDR6 VRAM (12,684 G3D Mark)~~
-- GPU: Nvidia ASRock Intel Arc Pro B65 Creator 32GB GDDR6 VRAM (~15,500 G3D Mark)
+- GPU: Nvidia ASRock Intel Arc Pro B65 Creator 32GB GDDR6 VRAM (~15,500 G3D Mark) ($1,200 New)
 - Motherboard: Asus Prime H610M-E D4
 - Screen: 23.8" Acer Nitro KG243Y P1BIP 1920x1080 (16:9) 144Hz ($130 New)
+- vLLM + Qwen3.8-27B Q6_K
 
 ## 2021 14" MacBook Pro M1 Max
 
