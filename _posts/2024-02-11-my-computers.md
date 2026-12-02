@@ -32,8 +32,10 @@ My quest to learn computer architecture and programming started in the 80s with 
 - Date acquired: June 2026 ($540 Used)
 - CPU: Intel Core i5-12400F 2.5GHz (Turbo 4.4GHz) 6-cores HT (19,578 CPU Mark)
 - Memory: 32GB DDR4-2666
-- Storage: 1TB M.2 NVMe
-- GPU: Nvidia GeForce GTX 1660 Super 6GB GDDR6 VRAM (12,684 G3D Mark)
+- Storage: (Windows) 1TB M.2 NVMe
+- Storage: (Linux) Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 Gen4x4
+- GPU: ~~Nvidia GeForce GTX 1660 Super 6GB GDDR6 VRAM (12,684 G3D Mark)~~
+- GPU: Nvidia ASRock Intel Arc Pro B65 Creator 32GB GDDR6 VRAM (~15,500 G3D Mark)
 - Motherboard: Asus Prime H610M-E D4
 - Screen: 23.8" Acer Nitro KG243Y P1BIP 1920x1080 (16:9) 144Hz ($130 New)
 
@@ -57,7 +59,7 @@ Comparable to: 14" MacBook Pro M4 10/10/16/24GB/512GB ($1,800)
 ## 2021 17" Razer Blade 17
 
 - Date acquired: October 2026 (FREE)
-- CPU: Intel Core i9-11900H 2.5GHz (Turbo 4.9GHz) 6-cores HT (19,691 CPU Mark)
+- CPU: Intel Core i9-11900H 2.5GHz (Turbo 4.9GHz) 8-cores HT (19,691 CPU Mark)
 - Memory: 64GB DDR4-3200 (51.2 Gb/s)
 - Storage 1: 1TB M.2 NVMe
 - Storage 2: 8TB M.2 NVMe
