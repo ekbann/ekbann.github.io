@@ -12,7 +12,7 @@ My quest to learn computer architecture and programming started in the 80s with 
 
 ![Apple 2 Plus](/assets/img/apple2plus-2.jpeg "Apple 2 Plus")
 
-## 2027 Micro Center AI Desktop
+## 2027 Micro Center AI Server
 
 - Date acquired: November 2026 ($2,935 New)
 - CPU: AMD Ryzen 9 9950X 4.30GHz 16-cores (65,676 CPU Mark)
