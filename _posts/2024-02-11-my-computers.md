@@ -12,6 +12,21 @@ My quest to learn computer architecture and programming started in the 80s with 
 
 ![Apple 2 Plus](/assets/img/apple2plus-2.jpeg "Apple 2 Plus")
 
+## 2027 Micro Center AI Desktop
+
+- Date acquired: November 2026 ($2,935 New)
+- CPU: AMD Ryzen 9 9950X 4.30GHz 16-cores (65,676 CPU Mark)
+- Cooler: Thermalright Peerless Assassin 120 SE
+- Memory: G.Skill Flare X5 32GB (2x 16GB) DDR5-6000
+- Storage: Samsung 990 1TB NVMe M.2 PCIe 4.0 Gen4 x4
+- GPU1: PNY NVIDIA GeForce RTX 5060 Ti OC 16GB GDDR7 VRAM (21,738 G3D Mark)
+- GPU2: PNY NVIDIA GeForce RTX 5060 Ti OC 16GB GDDR7 VRAM
+- Motherboard: Asus B850-Creator ProArt WiFi NEO AMD AM5 ATX
+- PSU: MSI MAG A1000GLS 1000W 80 Plus Gold ATX 3.1 Modular
+- Case: Montech AIR 903 MAX Tempered Glass ATX Mid-Tower
+- Screen: 23.8" Acer Nitro KG243Y P1BIP 1920x1080 (16:9) 144Hz ($130 New)
+- vLLM + Qwen3.8-27B Q6_K MTP GGUF
+
 ## 2026 13" MacBook Neo
 
 - Date acquired: April 2026 ($500)
@@ -32,13 +47,13 @@ My quest to learn computer architecture and programming started in the 80s with 
 - Date acquired: June 2026 ($540 Used)
 - CPU: Intel Core i5-12400F 2.5GHz (Turbo 4.4GHz) 6-cores HT (19,578 CPU Mark)
 - Memory: 32GB DDR4-2666
-- Storage: (Windows) 1TB M.2 NVMe
-- Storage: (Linux) Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 Gen4x4 ($165 New)
-- GPU: ~~Nvidia GeForce GTX 1660 Super 6GB GDDR6 VRAM (12,684 G3D Mark)~~
-- GPU: Nvidia ASRock Intel Arc Pro B65 Creator 32GB GDDR6 VRAM (~15,500 G3D Mark) ($1,200 New)
+- Storage: (Windows) PNY CS1031 1TB M.2 NVMe PCIe Gen3 x4
+- Storage: (Linux) Kingston NV3 1TB M.2 NVMe PCIe Gen4 x4 ($165 New)
+- GPU: ~~NVIDIA GeForce GTX 1660 Super 6GB GDDR6 VRAM (12,684 G3D Mark)~~
+- GPU: ASRock Intel Arc Pro B65 Creator 32GB GDDR6 VRAM (~15,500 G3D Mark) ($1,200 New)
 - Motherboard: Asus Prime H610M-E D4
 - Screen: 23.8" Acer Nitro KG243Y P1BIP 1920x1080 (16:9) 144Hz ($130 New)
-- vLLM + Qwen3.8-27B Q6_K
+- llama.cpp + Qwen3.8-27B Q6_K MTP GGUF
 
 ## 2021 14" MacBook Pro M1 Max
 
@@ -64,7 +79,7 @@ Comparable to: 14" MacBook Pro M4 10/10/16/24GB/512GB ($1,800)
 - Memory: 64GB DDR4-3200 (51.2 Gb/s)
 - Storage 1: 1TB M.2 NVMe
 - Storage 2: 8TB M.2 NVMe
-- GPU: Nvidia GeForce RTX 3080 16GB GDDR6 VRAM (384 Gb/s) (16,023 G3D Mark)
+- GPU: NVIDIA GeForce RTX 3080 16GB GDDR6 VRAM (384 Gb/s) (16,023 G3D Mark)
 - Screen: 17.3" 3840x2160 4K UHD 120Hz
 - LM Studio + ISTA-DASLab Qwen3.8-27B GSQ-RCO IQ3_S (Dense 3.5 bpw) (11.8GB) (~45t/s) (128K KV cache)
 - PolyStrata + Qwen3.6-35B-A3B IQ4_K_M (MoE 3.5 bpw) (20.8GB) (~90t/s) (256K KV cache)
